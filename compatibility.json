@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "component": "importer:APMI",
+  "source": "myparsleycat",
+  "provides": [],
+  "requires": []
+}
